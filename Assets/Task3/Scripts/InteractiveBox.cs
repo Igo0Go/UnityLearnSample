@@ -6,11 +6,27 @@ public class InteractiveBox : MonoBehaviour
 
     public void AddNext(InteractiveBox box)
     {
-        // Логика будет добавлена позже
+        next = box;
     }
 
     private void Update()
     {
-        // Логика будет добавлена позже
+        if (next != null)
+        {
+            Debug.DrawLine(transform.position, next.transform.position, Color.green);
+
+            RaycastHit hit;
+            Vector3 direction = next.transform.position - transform.position;
+
+            // Проверяем попадание луча в объект
+            if (Physics.Raycast(transform.position, direction, out hit))
+            {
+                ObstacleItem obstacle = hit.collider.GetComponent<ObstacleItem>();
+                if (obstacle != null)
+                {
+                    obstacle.GetDamage(Time.deltaTime);
+                }
+            }
+        }
     }
 }
