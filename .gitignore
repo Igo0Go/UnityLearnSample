@@ -58,3 +58,5 @@ sysinfo.txt
 # Crashlytics generated file
 crashlytics-build.properties
 
+# Игнорировать файлы макетов редактора Unity
+/UserSettings/
