@@ -1,0 +1,12 @@
+fileFormatVersion: 2
+guid: cf83d6972bc88734299ab0db38232e7e
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - rotationSound: {fileID: 8300000, guid: 0d579c887b3cdfc4d94026b4ccab9a46, type: 3}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
